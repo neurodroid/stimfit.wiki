@@ -1,3 +1,5 @@
+![](http://www.stimfit.org/Home_files/shapeimage_2.jpg)
+
 Stimfit is a free, fast and simple program for viewing and analyzing electrophysiological data. It's currently available for GNU/Linux, Mac OS X and Windows. It features an embedded Python shell that allows you to extend the program functionality by using numerical libraries such as [NumPy](http://numpy.scipy.org/) and [SciPy](http://www.scipy.org/). A standalone Python module for file i/o that doesn't depend on the graphical user interface is also available.
 
 We'd appreciate if you could cite the following publication when you use Stimfit for your research:
