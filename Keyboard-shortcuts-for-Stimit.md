@@ -34,6 +34,8 @@ Shortcut   | Action
 ------- | --- | 
 **`Ctrl+right cursor`** |	Move trace right
 **`Ctrl+left cursor `** |	Move trace left
+**`Ctrl+up cursor `** |	Next channel
+**`Ctrl+down cursor `** |	Previous channel
 **`Ctrl+O `**	| Open file
 **`Ctrl+W `**	| Close File
 **`Ctrl+Q `**	| Quit Stimfit
