@@ -1,41 +1,69 @@
-![](http://www.stimfit.org/Home_files/shapeimage_2.jpg)
+![Stimfit logo](https://neurodroid.github.io/stimfit/_static/stimfit_128.png)
 
-Stimfit is a free, fast and simple program for viewing and analyzing electrophysiological data. It's currently available for GNU/Linux, Mac OS X and Windows. It features an embedded Python shell that allows you to extend the program functionality by using numerical libraries such as [NumPy](http://numpy.scipy.org/) and [SciPy](http://www.scipy.org/). A standalone Python module for file i/o that doesn't depend on the graphical user interface is also available.
+Stimfit is a free, fast and simple program for viewing and analyzing electrophysiological data. It's currently available for GNU/Linux, macOS and Windows. It features an embedded Python shell that allows you to extend the program functionality by using numerical libraries such as [NumPy](https://numpy.org/) and [SciPy](https://scipy.org/). A standalone Python module for file I/O that doesn't depend on the graphical user interface is also available.
+
+> This wiki page is maintained from the main documentation workflow. The canonical documentation lives at [neurodroid.github.io/stimfit](https://neurodroid.github.io/stimfit/).
 
 We'd appreciate if you could cite the following publication when you use Stimfit for your research:
 
-Guzman SJ, Schlögl A, Schmidt-Hieber C (2014) Stimfit: quantifying electrophysiological data with Python. Front Neuroinform [doi: 10.3389/fninf.2014.00016](http://www.frontiersin.org/Journal/10.3389/fninf.2014.00016/abstract)
+Guzman SJ, Schlögl A, Schmidt-Hieber C (2014) Stimfit: quantifying electrophysiological data with Python. *Front Neuroinform* [doi:10.3389/fninf.2014.00016](https://doi.org/10.3389/fninf.2014.00016)
 
 ## Supported file types
 
-*     Read/write: CFS binary data, HDF5 files, Axon text files, ASCII files
-*     Read-only: Axon binary files versions 1 and 2 (pClamp 9 and 10, *.abf), Axograph files (*.axgd, *.axgx), HEKA files (*.dat, from version 0.10)
-*     Write-only: Igor binary waves (*.ibw) 
+- Read/write: CFS binary data, HDF5 files, Axon text files, ASCII files
+- Read-only: Axon binary files versions 1 and 2 (`*.abf`), Axograph files (`*.axgd`, `*.axgx`), HEKA files (`*.dat`)
+- Write-only: Igor binary waves (`*.ibw`)
 
 Support for other file types may be implemented upon request.
 
-## Building and installing for Windows
+## Installing and building
 
-The Windows version, including the python-stfio module, is available [here](https://github.com/neurodroid/stimfit/releases).
+### Windows
 
-## Building and installing for OS X
+Windows builds and packaging are based on Visual Studio 2022, CMake presets, `vcpkg`, and CPack. Current source-build instructions are documented here:
 
-Stimfit for OS X is available through [MacPorts](http://www.macports.org/). After [installation](https://www.macports.org/install.php), run
+- [Windows build guide](https://neurodroid.github.io/stimfit/win_install_guide/index.html)
+- [Repository build overview](https://github.com/neurodroid/stimfit/blob/master/BUILDING.md)
 
-`$ sudo port install stimfit py27-stfio`
+Release artifacts are published on the GitHub releases page:
 
-We don't supply installation packages for OS X any longer because of fragmentation issues with OS X versions (10.5--10.9), Python versions (2.x, 3.x) and architectures (i386, x86_64, ppc).
+- [Stimfit releases](https://github.com/neurodroid/stimfit/releases)
 
-## Debian and Ubuntu systems
+### macOS
 
-You can get Stimfit and the stfio module from the standard repositories:
+Stimfit on macOS is currently built from source with the CMake toolchain and MacPorts-oriented dependencies. Current instructions are documented here:
 
-`$ sudo apt-get install stimfit python-stfio`
+- [macOS build guide](https://neurodroid.github.io/stimfit/osx_install_guide/index.html)
+- [Repository build overview](https://github.com/neurodroid/stimfit/blob/master/BUILDING.md)
 
-More recent versions can be found on the [Debian Neuroscience Repository](http://neuro.debian.net/index.html), and there's a [bleeding-edge ppa](https://launchpad.net/~christsc-gmx/+archive/neuropy) for Ubuntu on launchpad.
+### Debian and Ubuntu systems
+
+You can get Stimfit and the `stfio` module from standard repositories on Debian-based systems:
+
+```bash
+sudo apt-get install stimfit python-stfio
+```
+
+For current source builds and dependency guidance, see:
+
+- [GNU/Linux build guide](https://neurodroid.github.io/stimfit/linux_install_guide/index.html)
+- [Repository build overview](https://github.com/neurodroid/stimfit/blob/master/BUILDING.md)
 
 ## Build from source
 
-The source code for the latest release can be obtained from [this ppa](https://launchpad.net/~christsc-gmx/+archive/neuropy/+packages). Or you can get the latest source from our [git repository](https://github.com/neurodroid/stimfit). Detailed building instructions for GNU/Linux are part of the on-line [documentation](http://www.stimfit.org/doc/sphinx/index.html). Build instructions for OS X can be found [here](http://www.stimfit.org/doc/sphinx/osx_install_guide/index.html).
+The source code lives in the main repository:
 
-Questions and comments can be posted to the [Google group](http://groups.google.com/group/stimfit). 
+- [neurodroid/stimfit](https://github.com/neurodroid/stimfit)
+
+Current build instructions are maintained in:
+
+- [Published documentation site](https://neurodroid.github.io/stimfit/)
+- [BUILDING.md](https://github.com/neurodroid/stimfit/blob/master/BUILDING.md)
+
+## Community and links
+
+- [Online documentation](https://neurodroid.github.io/stimfit/)
+- [Downloads and releases](https://github.com/neurodroid/stimfit/releases)
+- [Issues](https://github.com/neurodroid/stimfit/issues)
+- [Source repository](https://github.com/neurodroid/stimfit)
+- [User mailing list / Google group](https://groups.google.com/g/stimfit)
